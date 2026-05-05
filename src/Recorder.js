@@ -14,7 +14,7 @@ import MediaStates from './MediaStates';
 // Only import specific items from lodash to keep build size down
 import noop from 'lodash/noop';
 
-var RCTAudioRecorder = NativeModules.AudioRecorder;
+var RCTAudioRecorder = NativeModules.AudioRecorder || NativeModules.RCTAudioRecorder;
 
 var recorderId = 0;
 

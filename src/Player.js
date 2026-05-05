@@ -10,7 +10,7 @@ import identity from 'lodash/identity';
 import last from 'lodash/last';
 import noop from 'lodash/noop';
 
-const RCTAudioPlayer = NativeModules.AudioPlayer;
+const RCTAudioPlayer = NativeModules.AudioPlayer || NativeModules.RCTAudioPlayer;
 
 let playerId = 0;
 

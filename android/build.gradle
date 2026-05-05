@@ -1,11 +1,7 @@
 buildscript {
     repositories {
         google()
-        jcenter()
-    }
-
-    dependencies {
-        classpath 'com.android.tools.build:gradle:3.2.1'
+        mavenCentral()
     }
 }
 
@@ -23,14 +19,13 @@ android {
         minSdkVersion 19
         targetSdkVersion getExtOrDefault('targetSdkVersion', 28)
     }
-    lintOptions{
+    lint {
         abortOnError false
     }
 }
 
 repositories {
     google()
-    jcenter()
     mavenCentral()
 }
 
